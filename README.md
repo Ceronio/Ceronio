@@ -7,6 +7,15 @@ artificial intelligence and scientific evidence.
 
 ## Current public work
 
+### What a 95% on-time maintenance rate can hide
+
+In this fictional example, one team completes 90 of 90 work orders on time.
+The other completes 5 of 10. That's **95% across the property portfolio**
+and **50% at the second building**. What can a facilities manager verify
+from the totals alone?
+
+[See all six possible outcomes](https://github.com/Ceronio/Ceronio/tree/main/examples/maintenance) · [Inspect the Python check](https://github.com/Ceronio/Ceronio/blob/main/examples/maintenance/verify.py)
+
 ### CMIS Formal Verification
 
 A reproducible verification laboratory for mathematical formalizations,
